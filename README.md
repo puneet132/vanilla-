@@ -187,3 +187,7 @@ rather than being dropped into a fit check they can't run yet.
 
 `api/_llm.js` (server) and `app.js` (client) both hold a small curated list of
 selectable models per provider — keep them in sync if you add/remove a model.
+
+---
+
+Project links, deploy and secrets at a glance: [docs/PROJECT.md](docs/PROJECT.md)
